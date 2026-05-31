@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EducaKinder - El mejor inicio para su futuro</title>
+    
+    <!-- FUENTES: Fredoka One para títulos infantiles/llamativos y Quicksand para textos de lectura cómoda -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- ICONOS: Biblioteca FontAwesome para añadir soporte visual a menús, características y formularios -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- HOJA DE ESTILOS: Conexión con el archivo CSS que controla los colores, formas y animaciones -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+       🌟 BARRA DE NAVEGACIÓN (NAVBAR)
+       Menú superior que se mantiene fijo al hacer scroll para facilitar la navegación.
+       ========================================================================== -->
+    <nav class="navbar">
+        <!-- Logotipo con icono de birrete educativo -->
+        <div class="logo"><i class="fa-solid fa-graduation-cap"></i> Educa<span>Kinder</span></div>
+        
+        <!-- Enlaces internos de navegación rápida hacia las diferentes secciones del sitio -->
+        <ul class="nav-links">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="#beneficios">¿Por qué nosotros?</a></li>
+            <li><a href="#infraestructura">Instalaciones</a></li>
+            <li><a href="#programas">Niveles</a></li>
+            <li><a href="#cronograma">Horarios</a></li>
+            <li><a href="#talleres">Talleres</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <!-- Botón de acción resaltado en color verde para dirigir al formulario de C# -->
+            <li><a href="#contacto" class="btn-contacto">Inscribirse Ahora</a></li>
+        </ul>
+    </nav>
+
+    <!-- ==========================================================================
+       🚀 HERO SECTION (BIENVENIDA EMOCIONAL Y LLAMADO A LA ACCIÓN)
+       La primera pantalla que ven los padres. Busca impactar visual y emocionalmente.
+       ========================================================================== -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <!-- Etiqueta superior informativa de la gestión actual -->
+            <span class="badge"><i class="fa-solid fa-star"></i> Inscripciones Abiertas Gestiones 2026</span>
+            <h1>Donde el juego se transforma en <span>Futuro</span></h1>
+            <p>En EducaKinder no solo cuidamos a tus hijos, potenciamos su creatividad, felicidad e inteligencia emocional a través de metodologías activas y un entorno 100% seguro.</p>
+            
+            <!-- Botones de conversión rápida -->
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn btn-primary">Descubrir Más</a>
+                <a href="#programas" class="btn btn-secondary">Ver Programas</a>
+            </div>
+        </div>
+        
+        <!-- Contenedor de la imagen derecha estilizada en forma de burbuja animada en CSS -->
+        <div class="hero-image">
+            <div class="blob-image"></div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       💡 SECCIÓN: BENEFICIOS (¿POR QUÉ LES CONVIENE NUESTRO KINDER?)
+       Responde directamente a los dolores y preocupaciones de los padres (Seguridad, mente, amor).
+       ========================================================================== -->
+    <section id="beneficios" class="benefits-section">
+        <div class="section-title">
+            <span>Beneficios Exclusivos</span>
+            <h2>La tranquilidad que buscas, la educación que merecen</h2>
+        </div>
+        
+        <div class="benefits-grid">
+            <!-- Tarjeta 1: Seguridad -->
+            <div class="benefit-card">
+                <div class="benefit-icon icon-shield"><i class="fa-solid fa-user-shield"></i></div>
+                <h3>Seguridad Total Garantizada</h3>
+                <p>Monitoreo por cámaras en tiempo real, accesos estrictamente controlados y personal certificado en primeros auxilios pediátricos.</p>
+            </div>
+
+            <!-- Tarjeta 2: Estimulación Cognitiva -->
+            <div class="benefit-card">
+                <div class="benefit-icon icon-brain"><i class="fa-solid fa-brain"></i></div>
+                <h3>Estimulación Temprana Avanzada</h3>
+                <p>Desarrollamos el lenguaje, la motricidad fina y gruesa, y el pensamiento lógico mediante metodologías interactivas y dinámicas.</p>
+            </div>
+
+            <!-- Tarjeta 3: Inteligencia Emocional -->
+            <div class="benefit-card">
+                <div class="benefit-icon icon-heart"><i class="fa-solid fa-heart-pulse"></i></div>
+                <h3>Inteligencia Emocional</h3>
+                <p>Acompañamos a los pequeños a reconocer y gestionar sus emociones, fomentando la empatía, el compañerismo y la autoconfianza.</p>
+            </div>
+
+            <!-- Tarjeta 4: Salud Alimentaria -->
+            <div class="benefit-card">
+                <div class="benefit-icon icon-apple"><i class="fa-solid fa-apple-whole"></i></div>
+                <h3>Nutrición Balanceada</h3>
+                <p>Menús infantiles deliciosos diseñados por nutricionistas para asegurar un crecimiento fuerte, sano y lleno de vitalidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       🏢 NUEVA SECCIÓN: INFRAESTRUCTURA (CONTAMOS CON TODO LO NECESARIO)
+       Demuestra visualmente que el plantel cuenta con el equipamiento e insumos idóneos.
+       ========================================================================== -->
+    <section id="infraestructura" class="infrastructure-section">
+        <div class="section-title">
+            <span>Nuestro Espacio</span>
+            <h2>Un entorno diseñado exclusivamente para niños</h2>
+        </div>
+
+        <div class="infra-grid">
+            <!-- Elemento de infraestructura 1 -->
+            <div class="infra-item">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <h4>Aulas Temáticas Modernas</h4>
+                <p>Salones amplios, climatizados, con mobiliario ergonómico adaptado a su estatura y materiales didácticos no tóxicos de última generación.</p>
+            </div>
+            <!-- Elemento de infraestructura 2 -->
+            <div class="infra-item">
+                <i class="fa-solid fa-cloud-sun"></i>
+                <h4>Patio de Juegos Recreativos</h4>
+                <p>Área libre equipada con césped sintético amortiguador de caídas, toboganes, columpios seguros y circuitos de psicomotricidad.</p>
+            </div>
+            <!-- Elemento de infraestructura 3 -->
+            <div class="infra-item">
+                <i class="fa-solid fa-kit-medical"></i>
+                <h4>Enfermería y Control Sanitario</h4>
+                <p>Espacio equipado para revisiones básicas y atención de raspaduras o malestares menores. Higienización profunda diaria de juguetes.</p>
+            </div>
+            <!-- Elemento de infraestructura 4 -->
+            <div class="infra-item">
+                <i class="fa-solid fa-film"></i>
+                <h4>Sala Audiovisual e Interactiva</h4>
+                <p>Pantallas y proyectores interactivos para complementar lecciones con cuentos animados, canciones y dinámicas virtuales educativas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       🏫 SECCIÓN: PROGRAMAS EDUCATIVOS (NIVEL POR EDAD)
+       Clasificación clara de los grupos y cursos que atiende la institución.
+       ========================================================================== -->
+    <section id="programas" class="programs">
+        <div class="section-title">
+            <span>Nuestros Niveles</span>
+            <h2>Programas adaptados a cada etapa de crecimiento</h2>
+        </div>
+        
+        <div class="programs-grid">
+            <!-- Nivel 1 -->
+            <div class="program-card">
+                <span class="program-age">1 a 2 Años</span>
+                <div class="prog-icon"><i class="fa-solid fa-baby-carriage"></i></div>
+                <h3>Sala Maternal</h3>
+                <p>Un espacio lleno de ternura enfocado en la estimulación sensorial, exploración de texturas, sonidos y sus primeros pasos seguros.</p>
+            </div>
+            
+            <!-- Nivel 2 (Destacado en el diseño con la clase 'featured') -->
+            <div class="program-card featured">
+                <span class="program-age">3 a 4 Años</span>
+                <div class="prog-icon"><i class="fa-solid fa-shapes"></i></div>
+                <h3>Kinder Educativo</h3>
+                <p>¡Nuestra joya pedagógica! Iniciación a las ciencias básicas, desarrollo verbal continuo, destrezas de trazo, socialización y artes plásticas.</p>
+            </div>
+            
+            <!-- Nivel 3 -->
+            <div class="program-card">
+                <span class="program-age">5 Años</span>
+                <div class="prog-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                <h3>Pre-Primaria</h3>
+                <p>Preparación fluida, lúdica y sin estrés para el colegio. Lectoescritura divertida, lógica matemática avanzada y fomento de la autonomía.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       📅 NUEVA SECCIÓN: REPARTO DE CLASES / CRONOGRAMA DIARIO
+       Explica paso a paso cómo se distribuye una jornada para dar estructura y balance.
+       ========================================================================== -->
+    <section id="cronograma" class="schedule-section">
+        <div class="section-title">
+            <span>Rutina y Estructura</span>
+            <h2>¿Cómo se reparte un día en EducaKinder?</h2>
+        </div>
+
+        <div class="schedule-timeline">
+            <!-- Bloque de tiempo 1 -->
+            <div class="timeline-block">
+                <div class="time">08:00 - 08:30</div>
+                <div class="activity">
+                    <h4><i class="fa-solid fa-door-open"></i> Bienvenida y Activación</h4>
+                    <p>Recepción con música alegre, cantos grupales de saludo y ejercicios corporales ligeros para despertar la mente.</p>
+                </div>
+            </div>
+            <!-- Bloque de tiempo 2 -->
+            <div class="timeline-block">
+                <div class="time">08:30 - 10:00</div>
+                <div class="activity">
+                    <h4><i class="fa-solid fa-puzzle-piece"></i> Aprendizaje Central Cogno-Lógico</h4>
+                    <p>Clases base de pensamiento numérico, lectoescritura interactiva o ciencias naturales según el plan curricular adaptado.</p>
+                </div>
+            </div>
+            <!-- Bloque de tiempo 3 -->
+            <div class="timeline-block">
+                <div class="time">10:00 - 10:40</div>
+                <div class="activity">
+                    <h4><i class="fa-solid fa-cookie-bite"></i> Merienda Saludable y Recreo Libre</h4>
+                    <p>Consumo de alimentos bajo supervisión de modales en mesa y tiempo libre de juego en el patio para la socialización.</p>
+                </div>
+            </div>
+            <!-- Bloque de tiempo 4 -->
+            <div class="timeline-block">
+                <div class="time">10:40 - 12:00</div>
+                <div class="activity">
+                    <h4><i class="fa-solid fa-palette"></i> Talleres Especializados de Creatividad</h4>
+                    <p>Rotación diaria de disciplinas integradas: inglés infantil, robótica blanda, estimulación musical o artes manuales.</p>
+                </div>
+            </div>
+            <!-- Bloque de tiempo 5 -->
+            <div class="timeline-block">
+                <div class="time">12:00 - 12:30</div>
+                <div class="activity">
+                    <h4><i class="fa-solid fa-bed"></i> Relajación y Preparación de Salida</h4>
+                    <p>Ejercicios de respiración profunda, lectura guiada de cuentos de valores, orden de mochilas y despedida afectuosa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       🎨 NUEVA SECCIÓN: TALLERES Y CURSOS DE ESPECIALIDAD (VALOR AGREGADO)
+       Muestra materias extra que enriquecen el aprendizaje y marcan diferencia competitiva.
+       ========================================================================== -->
+    <section id="talleres" class="workshops-section">
+        <div class="section-title">
+            <span>Cursos de Especialidad Incluidos</span>
+            <h2>Talleres complementarios que potencian su talento</h2>
+        </div>
+
+        <div class="workshops-grid">
+            <!-- Taller 1 -->
+            <div class="workshop-card">
+                <div class="ws-icon" style="color: #4ea8de;"><i class="fa-solid fa-comments"></i></div>
+                <h3>Inglés Kids (Bilingüe)</h3>
+                <p>Introducción natural al idioma inglés a través de canciones, comandos diarios y juegos conversacionales interactivos.</p>
+            </div>
+            <!-- Taller 2 -->
+            <div class="workshop-card">
+                <div class="ws-icon" style="color: #ff6b81;"><i class="fa-solid fa-music"></i></div>
+                <h3>Iniciación Musical</h3>
+                <p>Uso de instrumentos de percusión infantiles para desarrollar el ritmo, el oído musical, la concentración y la coordinación de movimientos.</p>
+            </div>
+            <!-- Taller 3 -->
+            <div class="workshop-card">
+                <div class="ws-icon" style="color: #70e000;"><i class="fa-solid fa-utensils"></i></div>
+                <h3>Mini Chef Educativo</h3>
+                <p>Recetas frías y seguras que enseñan a los niños matemáticas básicas (medidas, porciones), texturas y buenos hábitos alimenticios.</p>
+            </div>
+            <!-- Taller 4 -->
+            <div class="workshop-card">
+                <div class="ws-icon" style="color: #9d4edd;"><i class="fa-solid fa-seedling"></i></div>
+                <h3>Huerto Escolar y Eco-Amor</h3>
+                <p>Contacto real con la naturaleza sembrando plantas y semillitas, promoviendo el respeto al medio ambiente y la paciencia.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       💬 SECCIÓN: TESTIMONIOS (SOCIAL PROOF / PRUEBA SOCIAL)
+       Genera validación externa a través del éxito y felicidad de otras familias.
+       ========================================================================== -->
+    <section id="testimonios" class="testimonials-section">
+        <div class="section-title">
+            <span>Opiniones Reales</span>
+            <h2>Lo que dicen los papás y mamás de EducaKinder</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"La mejor decisión que tomamos. Dejar a mi hijo sabiendo que está seguro y ver cómo regresa cantando y aprendiendo tanto no tiene precio."</p>
+                <div class="user-info"><strong>- Mamá de Mateo (3 años)</strong></div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"El avance en su motricidad y su forma de expresarse fue inmediato. El personal es increíblemente profesional y cariñoso."</p>
+                <div class="user-info"><strong>- Papá de Sofía (5 años)</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       📩 SECCIÓN: CONTACTO E INGRESO DE DATOS (CONEXIÓN DIRECTA A C#)
+       Recopila los datos y los envía empaquetados en un formato JSON al backend de escritorio.
+       ========================================================================== -->
+    <section id="contacto" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>¡Reserva el cupo de tu pequeño hoy mismo!</h2>
+                <p>Completa este formulario de pre-inscripción. La información se transferirá de manera instantánea a nuestro sistema centralizado de administración de escritorio Windows Forms para agendar tu entrevista familiar guiada.</p>
+                <div class="info-item"><i class="fa-solid fa-phone"></i> +591 71234567</div>
+                <div class="info-item"><i class="fa-solid fa-location-dot"></i> Dirección Central del Establecimiento</div>
+                <div class="info-item"><i class="fa-solid fa-clock"></i> Horario de Atención: 08:00 - 18:00</div>
+            </div>
+
+            <!-- Caja contenedora del formulario -->
+            <div class="contact-form">
+                <form id="kinderForm">
+                    <!-- SUBGRUPO 1: Datos específicos del estudiante -->
+                    <div class="form-group-title"><i class="fa-solid fa-child"></i> Datos del Pequeño</div>
+                    <input type="text" id="webNombre" placeholder="Nombre(s) del Estudiante" required>
+                    <input type="text" id="webApellido" placeholder="Apellido(s) del Estudiante" required>
+                    
+                    <!-- Fila doble para agrupar Edad y Género de manera estética en una sola línea -->
+                    <div class="form-row">
+                        <input type="number" id="webEdad" placeholder="Edad" min="1" max="6" required>
+                        <select id="webGenero" required>
+                            <option value="" disabled selected>Género</option>
+                            <option value="Masculino">Masculino</option>
+                            <option value="Femenino">Femenino</option>
+                        </select>
+                    </div>
+
+                    <!-- Selector de fecha de nacimiento -->
+                    <div class="date-group">
+                        <label for="webNacimiento"><i class="fa-regular fa-calendar-days"></i> Fecha Nacimiento:</label>
+                        <input type="date" id="webNacimiento" required>
+                    </div>
+
+                    <!-- SUBGRUPO 2: Datos de contacto del Tutor responsable -->
+                    <div class="form-group-title"><i class="fa-solid fa-user-group"></i> Datos del Padre o Tutor</div>
+                    <input type="text" id="webPadre" placeholder="Nombre Completo del Padre/Madre" required>
+                    <input type="tel" id="webTelefono" placeholder="Teléfono de Contacto Móvil" required>
+                    <input type="text" id="webDireccion" placeholder="Dirección de Domicilio Actual" required>
+
+                    <!-- Selector final del programa educativo -->
+                    <select id="webPrograma" required>
+                        <option value="" disabled selected>Seleccione el Programa de Interés</option>
+                        <option value="maternal">Maternal (1 a 2 años)</option>
+                        <option value="kinder">Kinder (3 a 4 años)</option>
+                        <option value="pre">Pre-Primaria (5 años)</option>
+                    </select>
+
+                    <!-- Botón de envío que activa el evento en script.js -->
+                    <button type="submit" class="btn btn-primary">Enviar Ficha de Pre-Inscripción</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       📋 FOOTER (PIE DE PÁGINA)
+       Información de derechos de autor e indicativo técnico de enlace.
+       ========================================================================== -->
+    <footer>
+        <p>&copy; 2026 EducaKinder. Todos los derechos reservados. Conectado en tiempo real con Gestión Interna .NET.</p>
+    </footer>
+
+    <!-- Script de lógica de red local para enviar datos a Windows Forms -->
+    <script src="script.js"></script>
+</body>
+</html>
